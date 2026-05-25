@@ -6,8 +6,6 @@
   - How well-built must the ideas be before they go on to launch?
   - Should we accept people who only have ideas, or should they already have something built?
   - How do we make sure participants have some sort of same starting line?
-- Day-to-day operations
-  - Planning of all events happening during the hackathon
 - More items to be added
 
 ## 2. What Needs to Be Done and By Whom
@@ -50,6 +48,11 @@ Responsibilities:
   - Thought / framing
 - Finalising the competition structure and related details
 - Deciding who leads what
+- Planning day-to-day events during the hackathon
+- Working with Sponsorship and Partnerships to decide:
+  - Which courses are going to happen
+  - Which classes are going to happen
+  - What events and activities happen during the competition
 
 #### Sponsorship and Partnerships
 
@@ -60,4 +63,7 @@ Responsibilities:
 - Manage the sponsorship deck
 - Use connections to get sponsorship for prizes
 - Reach out to media and media houses
-- Help manage day-to-day operations and event planning
+- Working with Chief of Competition to decide:
+  - Which courses are going to happen
+  - Which classes are going to happen
+  - What events and activities happen during the competition
