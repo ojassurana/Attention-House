@@ -34,6 +34,8 @@ Responsibilities:
 - Food
 - Chef on the day of the event
 - Wi-Fi
+- Deciding day-to-day logistics of the event
+- Procurement of items and supplies
 
 #### Chief of Competition
 
